@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeffrey Shragge Research Page</title>
+<style>
+:root{--bg:#f7f6f2;--surface:#ffffff;--text:#1d2329;--muted:#5b6670;--accent:#1f5f8b;--accent-soft:#e3edf4;--line:#dcdfe2;--gold:#b5892e;--ph:#fff4d6;--ph-text:#7a5a10}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#12161a;--surface:#1a2026;--text:#e6e9ec;--muted:#9aa5ae;--accent:#7fb6dd;--accent-soft:#1f2c36;--line:#2c343b;--gold:#d9b25e;--ph:#3a3018;--ph-text:#f0d58a}}
+:root[data-theme="dark"]{--bg:#12161a;--surface:#1a2026;--text:#e6e9ec;--muted:#9aa5ae;--accent:#7fb6dd;--accent-soft:#1f2c36;--line:#2c343b;--gold:#d9b25e;--ph:#3a3018;--ph-text:#f0d58a}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.6;font-size:17px;overflow-x:hidden}
+a{color:var(--accent)}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+.ph{background:var(--ph);color:var(--ph-text);padding:1px 6px;border-radius:4px;font-size:.92em}
+</style>
+</head>
+<body>
+<header>
+<div style="border-bottom:1px solid var(--line);background:var(--surface)">
+<div class="wrap" style="padding-top:14px;padding-bottom:14px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between">
+<div style="font-weight:700;letter-spacing:.02em">Jeffrey Shragge <span style="color:var(--muted);font-weight:500">· Computational Seismology</span></div>
+<nav style="display:flex;flex-wrap:wrap;gap:6px 16px;font-size:15px">
+<a href="#research" style="text-decoration:none">Research</a>
+<a href="#cteam" style="text-decoration:none">CTEAM</a>
+<a href="#software" style="text-decoration:none">Software</a>
+<a href="#people" style="text-decoration:none">People</a>
+<a href="#publications" style="text-decoration:none">Publications</a>
+<a href="#join" style="text-decoration:none">Join</a>
+</nav>
+</div>
+</div>
+<div class="wrap" style="padding-top:56px;padding-bottom:48px">
+<p style="margin:0 0 10px;color:var(--gold);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13px">Jeffrey Shragge Research Page · Colorado School of Mines</p>
+<h1 style="margin:0 0 14px;font-size:clamp(30px,6vw,48px);line-height:1.15">Computational Seismology</h1>
+<p style="margin:0 0 22px;color:var(--muted);max-width:680px;font-size:18px">I am a Professor of Geophysics in the School of Earth, Space and Planets and Director of the Center for Wave Phenomena (CWP) at Colorado School of Mines. My group, CTEAM, builds GPU-accelerated tools for seismic wave propagation, imaging and inversion, and applies them from the near surface to the deep crust.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<a href="https://cwp.mines.edu" style="background:var(--accent);color:var(--bg);padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:600">Center for Wave Phenomena</a>
+<a href="https://github.com/jshragge" style="border:1px solid var(--accent);padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:600">GitHub</a>
+<a href="https://scholar.google.com/citations?user=7K97bzgAAAAJ&amp;hl=en" style="border:1px solid var(--accent);padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:600">Google Scholar</a>
+</div>
+</div>
+</header>
+
+<style>
+.sec{padding:48px 0;border-top:1px solid var(--line)}
+.sec h2{margin:0 0 6px;font-size:28px}
+.sec .lede{margin:0 0 26px;color:var(--muted);max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+</style>
+<section id="research" class="sec">
+<div class="wrap">
+<h2>Research</h2>
+<p class="lede">We work where wave physics, numerical methods and high-performance computing meet, and we test our methods on field data.</p>
+<div class="grid">
+<div class="card"><h3>Wave propagation on GPUs</h3><p>CUDA finite-difference engines for acoustic, elastic and viscoelastic media, including topography, grid refinement and coupled acoustic–elastic domains.</p></div>
+<div class="card"><h3>Imaging and inversion</h3><p>Reverse time migration, full waveform inversion and true-amplitude imaging for surface and borehole (VSP) geometries.</p></div>
+<div class="card"><h3>Distributed acoustic sensing</h3><p>Fiber-optic DAS acquisition, processing and time-lapse monitoring, from boreholes to surface arrays.</p></div>
+<div class="card"><h3>Passive and ambient seismology</h3><p>Ambient noise tomography, ocean-bottom node interferometry and interferometric frequency-domain gradiometry.</p></div>
+<div class="card"><h3>Near-surface geophysics</h3><p>Surface-wave methods and shallow imaging for engineering, groundwater, geothermal and critical-minerals problems.</p></div>
+<div class="card"><h3>Medical seismology</h3><p>Bringing seismic imaging ideas to wave-based problems in medicine.</p></div>
+</div>
+</div>
+</section>
+
+<section id="cteam" class="sec">
+<div class="wrap">
+<h2>CTEAM</h2>
+<p class="lede">CTEAM, the Computational Team, is my research group within the Center for Wave Phenomena. CWP is a research consortium at Colorado School of Mines that works on seismic wave propagation, imaging and inversion with support from industry sponsors.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<a href="#people" style="background:var(--accent);color:var(--bg);padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:600">Meet the team</a>
+<a href="https://cwp.mines.edu" style="border:1px solid var(--accent);padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:600">Visit CWP</a>
+</div>
+</div>
+</section>
+
+<style>
+.list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.list li{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:14px 16px}
+.list b{display:block}
+.list span{color:var(--muted);font-size:15.5px}
+</style>
+<section id="software" class="sec">
+<div class="wrap">
+<h2>Software</h2>
+<p class="lede">We share our codes so that results can be reproduced. Most of our work builds on the Madagascar open-source framework.</p>
+<ul class="list">
+<li><b>GPU wave-propagation codes</b><span>Acoustic, elastic and viscoelastic propagators in CUDA. <span class="ph">Placeholder: add repo names and links</span></span></li>
+<li><b>Imaging and inversion tools</b><span>RTM and FWI workflows for HPC clusters. <span class="ph">Placeholder: add repo names and links</span></span></li>
+<li><b>Madagascar programs</b><span>Contributions to the Madagascar seismic processing package. <span class="ph">Placeholder: add links</span></span></li>
+</ul>
+<p style="margin:22px 0 0">All public code is on <a href="https://github.com/jshragge">github.com/jshragge</a>.</p>
+</div>
+</section>
+
+<style>
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.person{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;text-align:center}
+.avatar{width:72px;height:72px;border-radius:50%;margin:0 auto 10px;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:22px}
+.person b{display:block}
+.person span{color:var(--muted);font-size:14.5px}
+</style>
+<section id="people" class="sec">
+<div class="wrap">
+<h2>People</h2>
+<p class="lede">CTEAM brings together faculty, postdocs and graduate students across geophysics and computational science.</p>
+<div class="people">
+<div class="person"><div class="avatar">JS</div><b>Jeffrey Shragge</b><span>Professor of Geophysics<br>Director, CWP</span></div>
+<div class="person"><div class="avatar">?</div><b><span class="ph">Postdoc name</span></b><span>Postdoctoral researcher</span></div>
+<div class="person"><div class="avatar">?</div><b><span class="ph">Student name</span></b><span>PhD student</span></div>
+<div class="person"><div class="avatar">?</div><b><span class="ph">Student name</span></b><span>MS student</span></div>
+</div>
+<p style="margin:20px 0 0;color:var(--muted);font-size:15px"><span class="ph">Placeholder: add current members and an alumni list</span></p>
+</div>
+</section>
+
+<section id="publications" class="sec">
+<div class="wrap">
+<h2>Publications</h2>
+<p class="lede">Our papers appear in Geophysics, Geophysical Journal International and related journals, and many come with reproducible code.</p>
+<ul class="list">
+<li><b><span class="ph">Placeholder: recent paper title</span></b><span>Authors · Journal · Year</span></li>
+<li><b><span class="ph">Placeholder: recent paper title</span></b><span>Authors · Journal · Year</span></li>
+<li><b><span class="ph">Placeholder: recent paper title</span></b><span>Authors · Journal · Year</span></li>
+</ul>
+<p style="margin:22px 0 0">The full list is on <a href="https://scholar.google.com/citations?user=7K97bzgAAAAJ&amp;hl=en">Google Scholar</a>.</p>
+</div>
+</section>
+
+<style>
+.join{background:var(--accent-soft);border-radius:12px;padding:24px}
+.join h2{margin-top:0}
+</style>
+<section id="join" class="sec">
+<div class="wrap">
+<div class="join">
+<h2>Join us</h2>
+<p style="margin:0 0 12px;max-width:680px">We look for students with strong backgrounds in physics, mathematics, geophysics or computer science who enjoy writing code and working with real data.</p>
+<p style="margin:0 0 12px;max-width:680px">Graduate students join through the Geophysics graduate programs at Colorado School of Mines. Research is supported in part by the sponsors of the Center for Wave Phenomena.</p>
+<p style="margin:0;max-width:680px"><span class="ph">Placeholder: current openings and how to apply</span></p>
+</div>
+</div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:15px}
+</style>
+<footer>
+<div class="wrap">
+<p style="margin:0 0 4px"><b style="color:var(--text)">Jeffrey Shragge · Computational Seismology</b></p>
+<p style="margin:0 0 4px">CTEAM · Center for Wave Phenomena</p>
+<p style="margin:0 0 4px">School of Earth, Space and Planets · Colorado School of Mines</p>
+<p style="margin:0">Golden, CO 80401-1887</p>
+</div>
+</footer>
+</body>
+</html>
